@@ -74,13 +74,13 @@ Môi trường học tập An toàn thông tin tương tác được thiết k�
 1. **Clone repository:**
 ```bash
 git clone <repository-url>
-cd cybersecurity-lab
+cd cybersecurity
 ```
 
 1. **Cài đặt Python 3.9+:**
 ```bash
 sudo apt update
-sudo apt install python3.9 python3.9-venv python3-pip
+sudo apt install python3 python3-venv python3-pip -y
 ```
 
 2. **Tạo virtual environment:**
